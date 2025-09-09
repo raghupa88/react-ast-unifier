@@ -1,0 +1,34 @@
+{
+  "name": "react-ast-unifier",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "react-ast-unifier": "bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -w -p tsconfig.json",
+    "start": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.25.0",
+    "@babel/traverse": "^7.25.0",
+    "@babel/types": "^7.25.0",
+    "@swc/core": "^1.7.0",
+    "ast-types": "^0.16.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "fast-glob": "^3.3.2",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.10",
+    "jsonlines": "^0.1.1",
+    "recast": "^0.23.9",
+    "ts-morph": "^23.0.0",
+    "typescript": "^5.6.2"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.19",
+    "@types/glob": "^8.1.0"
+  }
+}
